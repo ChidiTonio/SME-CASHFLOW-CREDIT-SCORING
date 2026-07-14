@@ -4,7 +4,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch 2.0+](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Springer IJST](https://img.shields.io/badge/Published%20in-Springer%20IJST-green.svg)](https://www.springer.com/)
+[![Springer Target to be Published](https://img.shields.io/badge/Published%20in-Springer%20IJST-green.svg)](https://www.springer.com/)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/Explainable-Agentic-AI-SME-Credit-Scoring/blob/main/notebooks/colab_main_experiment.ipynb)
 
 > **Official implementation of the paper accepted at the *Iranian Journal of Science and Technology* (Springer).**
